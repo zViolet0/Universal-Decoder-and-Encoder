@@ -64,7 +64,7 @@ dotnet publish -c Release
 Run `udne` with no arguments to get a prompt:
 
 ```
-UDnE (Universal Decoder and Encoder) v0.1.0-beta
+UDnE (Universal Decoder and Encoder) 
 Type 'help' for commands, 'exit' to quit.
 
 udne> encode base64 hello world
