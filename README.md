@@ -42,7 +42,7 @@ Run `udne list` to see the current list at any time.
 
 ```bash
 git clone https://github.com/zViolet0/Universal-Decoder-and-Encoder
-cd UDnE
+cd Universal-Decoder-and-Encoder
 dotnet run
 ```
 
