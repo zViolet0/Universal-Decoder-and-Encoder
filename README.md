@@ -15,6 +15,7 @@
 - **Two modes:** interactive prompt or one-shot commands
 - **Binary-safe:** works on raw bytes internally, and prints hex if the result isn't readable text
 - **Easy to extend:** every format implements one small interface
+- **Auto-detect:** detects what codec the text is, and prints the result automatically
 
 ## Supported codecs
 
@@ -113,16 +114,6 @@ xor:secret+gzip+base64
 - **Decoding** runs the chain **right to left**.
 
 That means the same chain string works for both directions.
-
-## Project structure
-
-| File               | Purpose                                              |
-|--------------------|------------------------------------------------------|
-| `ICodec.cs`        | The interface every codec implements                 |
-| `Codecs.cs`        | All built-in codec classes                           |
-| `CodecRegistry.cs` | Registers codecs so they can be looked up by name    |
-| `Pipeline.cs`      | Parses and runs codec chains                         |
-| `Program.cs`       | Console front end                                    |
 
 ## Adding your own codec
 
