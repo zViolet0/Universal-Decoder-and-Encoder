@@ -1,7 +1,7 @@
 using System.Text;
 using UDnE;
 
-const string Version = "0.1.0-beta";
+const string Version = "1.0-beta.1";
 
 if (args.Length == 0)
 {
